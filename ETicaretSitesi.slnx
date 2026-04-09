@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="ETicaretSitesi.API/ETicaretSitesi.API.csproj" />
+    <Project Path="ETicaretSitesi.Application/ETicaretSitesi.Application.csproj" />
+    <Project Path="ETicaretSitesi.Domain/ETicaretSitesi.Domain.csproj" />
+    <Project Path="ETicaretSitesi.Infrastructure/ETicaretSitesi.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Frontend/" />
+</Solution>
